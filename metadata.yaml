@@ -1,0 +1,5 @@
+homepage: "https://dugadigital.com"
+documentation: "https://github.com/duga-digital-public/gtm-template-email-normaliser#readme"
+versions:
+  - sha: 12596d016ec372fbd08c29e7575ecbfd4cde6ec9
+    changeNotes: Initial release.
